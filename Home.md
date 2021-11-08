@@ -1,5 +1,7 @@
 Welcome to the Test_Software_Documentation wiki!
 
+# How to create a table
+
 | Item 1| Item 2 | Item 3 | Item 4 |
 --- | --- | --- | ---
 | Some random text | Other random text | More random text | Even more random text |
