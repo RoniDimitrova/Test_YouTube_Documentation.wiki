@@ -1,4 +1,4 @@
-![rabbit](https://github.com/RoniDimitrova/Test_Software_Documentation/blob/main/rabbid_01ahr.jpg)
+![YouTube Home](https://github.com/RoniDimitrova/Test_Software_Documentation/blob/main/youtube_home.jpg)
 
 # Overview
 [YouTube](www.youtube.com) is a video-streaming website and a social network that allows you to:
