@@ -1,9 +1,13 @@
 ![rabbit](https://github.com/RoniDimitrova/Test_Software_Documentation/blob/main/rabbid_01ahr.jpg)
-# Welcome to the Test_Software_Documentation wiki!
 
-## How to create a table
+# Overview
+[YouTube](www.youtube.com) is a video-streaming website and a social network that allows you to:
+1. Watch all kinds of videos
+2. Comment and rate videos
+3. Create playlists of your favourite videos
+4. Create a YouTube channel to publish videos
+5. Subscribe to other Youtube users' channels
+# Detailed Overview
+This document teaches you how to create a YouTube Channel and publish videos. 
 
-| Item 1| Item 2 | Item 3 | Item 4 |
---- | --- | --- | ---
-| Some random text | Other random text | More random text | Even more random text |
-| Rule 1| Rule 2 | Rule 3 | Rule 4 |
+
