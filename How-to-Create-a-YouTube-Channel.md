@@ -1,27 +1,39 @@
 ## Concept
-### Summary
-This section explains how to create a YouTube Channel. 
-### Detailed Overview
-A user profiles on YouTube is referred to as a “channel”. The channel contains playlists and videos that the user has created, as well as comments and ratings from viewers.
-### Example
-Having your own channel allows you to upload videos and group them into playlists.
-Users can subscribe to your channel and get notified every time you upload a new video.
 
+### Summary
+Here, you will learn how to create your first YouTube Channel. 
+
+### Detailed Overview
+We will show you how to:
+* create a free personal YouTube channel
+* set up a YouTube account if you don't have one
+
+### Example
+Want to spread the word and promote your videos?
+<br>A YouTube Channel will allow your viewers to share and subscribe to your channel and stay tuned on your latest videos. 
 
 ## Task
 ### Summary
-_In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page._
+Creating a YouTube Channel will allow you to upload videos, subscribe to other channels or comment and rate videos.
 ### Prerequisites
-_In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page._
+You will need a stable connection, a browser and a Google account
+
+**NOTE: YouTube is owned by Google. If you have an account for another Google-owned service like Gmail or Google Maps, then you already have a YouTube account!  Just sign in with the credentials that you already have!
+<br>If you don't have one, check the tutorial on how to create a YouTube account from scratch.**
+
 ### Steps
-_In this section provide the steps that the users need to follow to achieve the needed result. Make sure you focus on the exact steps that the user needs to perform._
+1. Go to [www.youtube.com](www.youtube.com) in your web browser and log in.
+2. Click on your profile picture on the top-right corner and select **Create a channel**.
+3. Choose a name for your channel, then select **Confirm**.
+ 
 ### Result
-_In this section provide information on the expected result, once the user performs the steps of the task._
+Et voilà! You have just created your first YouTube channel. You can now customize it, upload videos and get subscribers!
 ### Example
-_In this section example on performing the steps to achieve the expected result._
+You can officially contribute to the YouTube community. Now that you have a channel, you will see that you can like or comment on videos and subscribe to your favourite YouTube channels.
+What's more, you can upload your own videos now. To learn how, visit the Upload a video on YouTube page.
 
 ## Reference
 ### Summary
-_In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page._
-### <Freestyle Heading>
-_Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
+For more information, watch the official YouTube video tutorial on how to set up an account and create a channel.
+### <Getting started | How and why to sign in to YouTube and create a YouTube channel>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/l0eM1_JVqHE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
