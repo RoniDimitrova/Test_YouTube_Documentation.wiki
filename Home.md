@@ -1,13 +1,12 @@
-![YouTube Home](https://github.com/RoniDimitrova/Test_Software_Documentation/blob/main/youtube_home.jpg)
+Welcome to the sample Youtube guide for Beginners!
 
 # Overview
-[YouTube](www.youtube.com) is a video-streaming website and a social network that allows you to:
-1. Watch all kinds of videos
-2. Comment and rate videos
-3. Create playlists of your favorite videos
-4. Create a YouTube channel and upload videos
-5. Subscribe to other Youtube users' channels
+This guide teaches you how to create a YouTube Channel and upload videos on [YouTube](www.youtube.com). 
+
 # Detailed Overview
-This document teaches you how to create a YouTube Channel and upload videos on YouTube. 
+You will learn how to:
+* Create a YouTube channel
+* Upload videos on YouTube
+* Set up a YouTube account (if you don't have one)
 
-
+![YouTube Home](https://github.com/RoniDimitrova/Test_Software_Documentation/blob/main/youtube_home.jpg)
