@@ -19,7 +19,7 @@ Creating a YouTube Channel will allow you to upload videos, subscribe to other c
 You will need a stable connection, a browser and a Google account
 
 **NOTE: YouTube is owned by Google. If you have an account for another Google-owned service like Gmail or Google Maps, then you already have a YouTube account!  Just sign in with the credentials that you already have!
-<br>If you don't have one, check the tutorial on how to create a YouTube account from scratch.**
+<br>If you don't have one, check the tutorial on [[How to Create a Google Account from Scratch]]**
 
 ### Steps
 1. Go to [www.youtube.com](www.youtube.com) in your web browser and log in.
