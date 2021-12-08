@@ -32,7 +32,16 @@ You will need:
 3. Choose the video you wish to upload. You can upload up to 15 videos at a time.
 <img src="https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/browse%20a%20file%20to%20upload.png" width="60%" height="auto">
 
-4. Fill in the required details
+4. Fill in the required **details**
+
+| Details|  Description | Tips  | 
+|---|---|---|
+| Title  | Your video title   |Think of a catchy and creative title to boost interest and more views.   |   
+|  Description | Your video description, it appears below the video  | Be short but informative. Include keywords, as well as the name of your channel and video title.  |   
+|  Thumbnail | The image that the viewers see before clicking the video  |  You can use Youtube generated thumbnails or upload your own image. |  
+| Playlist| Allows you to add your video to a new or existing playlist|Playlists allow you to organize your content and help viewers to find it easier. 
+| Audeince| Specify if your video is suitable for kids or not | Be honest about your content and comply with YouTube's policy. If not, YouTube could remove your video!
+|Age restriction | Restrict your video access to an 18+ audience  | You must restrict your video if it contains violence, nudity, sexual content or any disturbing imagery. 
 
 
  
