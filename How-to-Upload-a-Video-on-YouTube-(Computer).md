@@ -1,25 +1,27 @@
 ## Concept
 
 ### Summary
-Here, you will learn how to create your first YouTube Channel. 
+You will learn how to upload and publish videos on YouTube. 
 
 ### Detailed Overview
-We will show you how to:
-* create a free personal YouTube channel
-* set up a YouTube account if you don't have one
+This page will provide you with the steps necessary to:
+* Upload videos on YouTube
+* Personalize your videos' description and visibility
+* Publish videos on YouTube
 
 ### Example
-Want to spread the word and promote your videos?
-<br>A YouTube Channel will allow your viewers to share and subscribe to your channel and stay tuned on your latest videos. 
+Each video you upload and publish needs to be personalized and categorized based on its content. Applying the appropriate video options and descriptions can boost your channel's visibility and help you get more subscribers. 
 
 ## Task
 ### Summary
-Creating a YouTube Channel will allow you to upload videos, subscribe to other channels or comment and rate videos.
+Uploading and publishing videos on YouTube will help you promote your channel and gain subscribers.
 ### Prerequisites
-You will need a stable connection, a browser and a Google account
+You will need:
+* stable internet connection
+* a browser
+* a YouTube channel
 
-**NOTE: YouTube is owned by Google. If you have an account for another Google-owned service like Gmail or Google Maps, then you already have a YouTube account!  Just sign in with the credentials that you already have!
-<br>If you don't have one, check the tutorial on how to create a YouTube account from scratch.**
+** Don't have a YouTube channel yet? It takes 3 simple steps to create one. To learn how, visit [[How to Create a YouTube Channel]] page.**
 
 ### Steps
 1. Go to [www.youtube.com](www.youtube.com) in your web browser and log in.
