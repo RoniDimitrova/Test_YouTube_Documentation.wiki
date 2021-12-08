@@ -14,28 +14,35 @@ Each video you upload and publish needs to be personalized and categorized based
 
 ## Task
 ### Summary
-Uploading and publishing videos on YouTube will help you promote your channel and gain subscribers.
+Uploading and publishing videos on YouTube will allow you to share your content with other people
 ### Prerequisites
 You will need:
 * stable internet connection
 * a browser
 * a YouTube channel
 
-** Don't have a YouTube channel yet? It takes 3 simple steps to create one. To learn how, visit [[How to Create a YouTube Channel]] page.**
+>**Don't have a YouTube channel yet? It takes 3 simple steps to create one. To learn how, visit [[How to Create a YouTube Channel]] page.**
 
 ### Steps
 1. Go to [www.youtube.com](www.youtube.com) in your web browser and log in.
-2. Click on your profile picture on the top-right corner and select **Create a channel**.
-3. Choose a name for your channel, then select **Confirm**.
+2. In the top-right corner, click on the camera icon and select **Upload video**.
+
+![Step 2 Select Upload Videos](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/camera%20button.png)
+
+3. Choose the video you wish to upload. You can upload up to 15 videos at a time.
+<img src="https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/browse%20a%20file%20to%20upload.png" width="60%" height="auto">
+
+4. Fill in the required details
+
+
  
 ### Result
-Et voilà! You have just created your first YouTube channel. You can now customize it, upload videos and get subscribers!
+Congratz! If you've made it so far that means you have successfully uploaded your first video on YouTube.
 ### Example
-You can officially contribute to the YouTube community. Now that you have a channel, you will see that you can like or comment on videos and subscribe to your favourite YouTube channels.
-What's more, you can upload your own videos now. To learn how, visit the Upload a video on YouTube page.
+As a publisher, you can now receive comments and ratings for your videos. You can gather subscribers to your cause and share your awesome content. Good luck!
 
 ## Reference
 ### Summary
-For more information, watch the official YouTube video tutorial on how to set up an account and create a channel.
+
 ### <Getting started | How and why to sign in to YouTube and create a YouTube channel>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/l0eM1_JVqHE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
