@@ -35,5 +35,6 @@ What's more, you can upload your own videos now. To learn how, visit the Upload 
 ## Reference
 ### Summary
 For more information, watch the official YouTube video tutorial on how to set up an account and create a channel.
-### <Getting started | How and why to sign in to YouTube and create a YouTube channel>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/l0eM1_JVqHE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+### Getting started | How and why to sign in to YouTube and create a YouTube channel
+
+[![How and why to sign in to YouTube and create a YouTube channel](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video-tutorial.png)](https://www.youtube.com/watch?v=l0eM1_JVqHE "How and why to sign in to YouTube and create a YouTube channel")
