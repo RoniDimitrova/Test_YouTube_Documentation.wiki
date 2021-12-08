@@ -29,8 +29,8 @@ You will need a stable connection, a browser and a Google account
 ### Result
 Et voilà! You have just created your first YouTube channel. You can now customize it, upload videos and get subscribers!
 ### Example
-You can officially contribute to the YouTube community. Now that you have a channel, you will see that you can like or comment on videos and subscribe to your favourite YouTube channels.
-What's more, you can upload your own videos now. To learn how, visit the Upload a video on YouTube page.
+You can officially contribute to the YouTube community. Now that you have a channel, you will see that you can like or comment on videos and subscribe to your favorite YouTube channels.
+<be>What's more, you can upload your own videos. To learn how, visit the [[How to Upload a Video on YouTube]] page.
 
 ## Reference
 ### Summary
