@@ -31,11 +31,14 @@ You will need:
 
 #### 3. Choose the video you wish to upload. You can upload up to 15 videos at a time.
 
-<img src="https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/choose%20a%20file%20to%20upload.png" width="60%" height="auto">
+<img src="https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/choose%20a%20file%20to%20upload.png" width="70%" height="auto">
 
 #### 4. Fill in the required details and press **NEXT**.
 
-![Step 4 Fill in Details](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/upload%20details%20complete.png)
+[Click here for full size image](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/upload%20details%20complete.png)
+
+[[https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/upload%20details%20complete.png|alt=YouTube Upload Video Details]]
+
 
 | Details|  Description | Tips  | 
 |---|---|---|
@@ -53,7 +56,7 @@ In this section you can add:
 * **End screens** at the end of your video to promote content
 * **Cards** featuring links to channels, playlists or videos to make your video more interactive
 
-<img src="https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video%20elements.png" width="60%" height="auto">
+<img src="https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video%20elements.png" width="70%" height="auto">
 
 >**NOTE: The fields in step 5 are not obligatory. You can always skip them and come back to them later.**
 
@@ -74,7 +77,7 @@ YouTube gives you 3 options:
 * **Private:** You and the people you choose can watch the video. It won't appear on your channel nor on YouTube search.
 * **Unlisted:** Anyone with the link can watch and share the video. It won't appear on your channel nor on YouTube search.
 
-<img src="https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video%20visibility.png" width="60%" height="auto">
+<img src="https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video%20visibility.png" width="70%" height="auto">
 
 >**NOTE: Public visibility gives you the extra option to set your video as an instant Premiere.<br>Premieres lets you and your viewers watch and experience your new video together in real time. What better way to make publishing yet more epic!**
  
