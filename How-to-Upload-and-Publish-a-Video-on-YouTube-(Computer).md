@@ -60,15 +60,22 @@ In this section you can add:
 
 #### 6. Check for copyright issues and click **NEXT**.
 Every new video uploaded to YouTube is scanned for copyright content. In case of issues, **YouTube automatically files a copyright claim**.
-Make sure to use free license audio and video content to avoid any restrictions or permanent removal of your video. 
-After 3 copyright claims, YouTube automatically deletes your channel so be careful!
+<br>Make sure to use free license audio and video content to avoid any restrictions or permanent removal of your video. 
+<br>After 3 copyright claims, YouTube automatically deletes your channel so be careful!
 
->**NOTE: The copyright check takes a while, depending on your video size. Still, the process works in the background so you can always continue with publishing the video and fix any issues later.
-**
+><img src="https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video%20copyrights.png" width="60%" height="auto">
+
+>**NOTE: The copyright check takes a while, depending on your video size. Still, the process works in the background so you can always continue with publishing the video and fix any issues later.**
 
 #### 7. Choose the video visibility, then click **SAVE**. 
+Choose who do you want to see your video. YouTube gives you 3 options:
+* **Public:** Anyone can see and share your video.
+* **Private:** You and the people you choose can watch the video. It won't appear on your channel nor on YouTube search.
+* **Unlisted:** Anyone with the link can watch and share the video. It won't appear on your channel nor on YouTube search.
 
+><img src="https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video%20visibility.png" width="60%" height="auto">
 
+>**NOTE: Public visibility gives you the extra option to set your video as an instant Premiere.<br>Premieres lets you and your viewers watch and experience your new video together in real time. What better way to make publishing yet more epic!**
  
 ### Result
 Congratz! If you've made it so far that means you have successfully uploaded your first video on YouTube.
@@ -77,6 +84,6 @@ As a publisher, you can now receive comments and ratings for your videos. You ca
 
 ## Reference
 ### Summary
-
-### <Getting started | How and why to sign in to YouTube and create a YouTube channel>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/l0eM1_JVqHE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+If that information is not overwhelming enough, YouTube offers further video options for users interested in using YouTube for monetization and promotion purposes. You can visit their official help center in the link, below:
+### <Upload Videos in YouTube Studio>
+https://support.google.com/youtube/answer/57407?hl=en&co=GENIE.Platform%3DDesktop&oco=1#zippy=%2Cdetails%2Cmonetization%2Cad-suitability%2Cvideo-elements%2Cchecks%2Cvisibility%2Cunderstand-video-quality-processing
