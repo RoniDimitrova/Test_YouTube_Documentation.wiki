@@ -35,10 +35,9 @@ You will need:
 
 #### 4. Fill in the required details and press **NEXT**.
 
-[Click here for full size image](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/upload%20details%20complete.png)
+[Click here for full-size image](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/upload%20details%20complete.png)
 
-[[https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/upload%20details%20complete.png|alt=YouTube Upload Video Details]]
-
+[![Click here for full-size image](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/upload%20details%20complete.png)](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/upload%20details%20complete.png "Fill in the required details and press **NEXT**")
 
 | Details|  Description | Tips  | 
 |---|---|---|
@@ -56,7 +55,9 @@ In this section you can add:
 * **End screens** at the end of your video to promote content
 * **Cards** featuring links to channels, playlists or videos to make your video more interactive
 
-<img src="https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video%20elements.png" width="70%" height="auto">
+[Click here for full-size image](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video%20elements.png)
+
+[![Click here for full-size image](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video%20elements.png)](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video%20elements.png "Add video elements, then click **NEXT**")
 
 >**NOTE: The fields in step 5 are not obligatory. You can always skip them and come back to them later.**
 
@@ -66,7 +67,9 @@ Every new video uploaded to YouTube is scanned for copyright content. In case of
 <br>Make sure to use free license audio and video content to avoid any restrictions or permanent removal of your video. 
 <br>After 3 copyright claims, YouTube automatically deletes your channel so be careful!
 
-<img src="https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video%20copyrights.png" width="70%" height="auto">
+[Click here for full-size image](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video%20copyrights.png)
+
+[![Click here for full-size image](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video%20copyrights.png)](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video%20copyrights.png "Check for copyright issues and click **NEXT**")
 
 >**NOTE: The copyright check takes a while, depending on your video size. Still, the process works in the background so you can always continue with publishing the video and fix any issues later.**
 
@@ -77,7 +80,9 @@ YouTube gives you 3 options:
 * **Private:** You and the people you choose can watch the video. It won't appear on your channel nor on YouTube search.
 * **Unlisted:** Anyone with the link can watch and share the video. It won't appear on your channel nor on YouTube search.
 
-<img src="https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video%20visibility.png" width="70%" height="auto">
+[Click here for full-size image](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video%20visibility.png)
+
+[![Click here for full-size image](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video%20visibility.png)](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/video%20visibility.png "Choose the video visibility, then click **SAVE**")
 
 >**NOTE: Public visibility gives you the extra option to set your video as an instant Premiere.<br>Premieres lets you and your viewers watch and experience your new video together in real time. What better way to make publishing yet more epic!**
  
