@@ -4,7 +4,7 @@
 Here, you will learn how to create your first YouTube Channel. 
 
 ### Detailed Overview
-We will show you how to:
+You will find out how to:
 * create a free personal YouTube channel
 * set up a YouTube account if you don't have one
 
@@ -19,15 +19,21 @@ Creating a YouTube Channel will allow you to upload videos, subscribe to other c
 You will need a stable connection, a browser and a Google account
 
 >**NOTE: YouTube is owned by Google. If you have an account for another Google-owned service like Gmail or Google Maps, then you already have a YouTube account!  Just sign in with the credentials that you already have!
-<br>If you don't have one, check the tutorial on [[How to Create a Google Account from Scratch]]**
+<br>If you don't have one, check the tutorial on [[How to Create a Google Account from Scratch]]**.
 
 ### Steps
 1. Go to [www.youtube.com](www.youtube.com) in your web browser and log in.
 2. Click on your profile picture on the top-right corner and select **Create a channel**.
+
+![create a channel](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/images/Create%20a%20YouTube%20Channel/select%20create%20channel.png)
+
 3. Choose a name for your channel, then select **Confirm**.
+
+![Name and Confirm Channel](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/images/Create%20a%20YouTube%20Channel/name%20and%20confirm%20channel.png)
  
 ### Result
 Et voilà! You have just created your first YouTube channel. You can now customize it, upload videos and get subscribers!
+
 ### Example
 You can officially contribute to the YouTube community. Now that you have a channel, you will see that you can like or comment on videos and subscribe to your favorite YouTube channels.
 
