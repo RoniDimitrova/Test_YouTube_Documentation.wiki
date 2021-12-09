@@ -53,7 +53,7 @@ You will need a stable internet connection and a web browser.
 >![Use My Current Email Instead](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/images/Create%20a%20Personal%20Google%20Account/create%20google%20account%20no%20Gmail.png)
 
 5. Check your email address and copy the 5-digit code sent from Google.
-> **NOTE: You will receive an email asking you to confirm your Google Account. If you don't get an email, make sure you typed it correctly.**  
+> NOTE: You will receive an email asking you to confirm your Google Account. If you don't get an email, make sure you typed it correctly.  
 6. Enter the 5-digit code and click **VERIFY**.
 
 >![Enter the 5-digit Code and Click Veryfiy](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/images/Create%20a%20Personal%20Google%20Account/code%20verification.png)
