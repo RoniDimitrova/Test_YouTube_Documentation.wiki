@@ -36,7 +36,7 @@ You will need a stable connection, a browser and a Google account
 <br>If you don't have one, check the tutorial on [[How to Create a Google Account from Scratch]]**.
 
 ### Steps
-1. Go to [www.youtube.com](www.youtube.com) in your web browser and log in.
+1. Go to [www.youtube.com](https://www.youtube.com/) in your web browser and log in.
 2. Click on your profile picture on the top-right corner and select **Create a channel**.
 
 ![create a channel](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/images/Create%20a%20YouTube%20Channel/select%20create%20channel.png)
