@@ -35,7 +35,7 @@ You will need:
 * a browser
 * a YouTube channel
 
->**Don't have a YouTube channel yet? It takes 3 simple steps to create one. Learn how on [[How to Create a YouTube Channel]] page.**
+> **Don't have a YouTube channel yet? It takes 3 simple steps to create one. Learn how on How to [[Create a YouTube Channel]] page.**
 
 ### Steps
 #### 1. Go to [www.youtube.com](www.youtube.com) in your web browser and log in with your Google account.
