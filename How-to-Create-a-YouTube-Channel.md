@@ -41,7 +41,7 @@ You will need a stable connection, a browser and a Google account
 
 ![create a channel](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/images/Create%20a%20YouTube%20Channel/select%20create%20channel.png)
 
-3. Choose a name for your channel, then select **Confirm**.
+3. Choose a name for your channel, then select **CREATE CHANNEL**.
 
 ![Name and Confirm Channel](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/images/Create%20a%20YouTube%20Channel/name%20and%20confirm%20channel.png)
  
@@ -51,7 +51,7 @@ Et voilà! You have just created your first YouTube channel. You can now customi
 ### Example
 You can officially contribute to the YouTube community. Now that you have a channel, you will see that you can like or comment on videos and subscribe to your favorite YouTube channels.
 
-What's more, you can upload your own videos. To learn how, visit the [[How to Upload a Video on YouTube]] page.
+What's more, you can upload your own videos. To learn how, visit the [[How to Upload and Publish a Video on YouTube (for PC)]] page.
 
 ## Reference
 ### Summary
