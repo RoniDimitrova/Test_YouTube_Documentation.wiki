@@ -45,16 +45,19 @@ You will need a stable internet connection and a web browser.
 2. Click **create account** -> _For myself_ , then click **NEXT**
 
 >![Create Account For Myself](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/images/Create%20a%20Personal%20Google%20Account/signin%20Google.png)
+***
 
 3. Fill in your personal details, then click **NEXT**.
 
 >![Fill in Your Personal Details](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/images/Create%20a%20Personal%20Google%20Account/Create%20Your%20Google%20Account.png)
+***
 
 4. Add and verify your phone number.
 
 >NOTE: Step 5 is optional and for security reasons only. You can skip it or add your phone number later. 
 
 >![Add and Verify Your Phone Number](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/images/Create%20a%20Personal%20Google%20Account/verify%20phone%20number%20google%20account.png)
+***
 
 5. Click **NEXT** to complete the registration.
 
@@ -63,18 +66,20 @@ You will need a stable internet connection and a web browser.
 2. Click **create account** -> _For myself_ , then click **NEXT**
 
 >![Step 2 Create Account For Myself](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/images/Create%20a%20Personal%20Google%20Account/signin%20Google.png)
+***
 
 3. Click **Use my current email address instead** and enter your email address.
 4. Click **NEXT**.
 
 >![Use My Current Email Instead](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/images/Create%20a%20Personal%20Google%20Account/create%20google%20account%20no%20Gmail.png)
+***
 
 5. Check your email address and copy the digit code sent from Google.
 > NOTE: You will receive an email asking you to confirm your Google Account. If you don't get an email, make sure you typed it correctly.  
 6. Enter the digit code and click **VERIFY**.
 
 >![Enter the digit Code and Click Veryfiy](https://github.com/RoniDimitrova/Test_YouTube_Documentation/blob/main/images/Create%20a%20Personal%20Google%20Account/code%20verification.png)
-
+***
 
 ### Result
 You have successfully created your Google account. You can now explore its numerous benefits, enjoy!
