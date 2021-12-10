@@ -1,7 +1,7 @@
 
 # Overview
 Welcome to the sample Youtube guide for Beginners!
-This guide teaches you how to create a YouTube Channel and upload videos on [YouTube](www.youtube.com). 
+<br> This guide teaches you how to create a YouTube Channel and upload videos on [YouTube](https://www.youtube.com/). 
 
 # Detailed Overview
 You will learn how to:
