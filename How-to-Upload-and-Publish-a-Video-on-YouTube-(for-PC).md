@@ -1,3 +1,17 @@
+#### Contents
+- [Concept](#concept)
+  * [Summary](#summary)
+  * [Detailed Overview](#detailed-overview)
+  * [Example](#example)
+- [Task](#task)
+  * [Summary](#summary-1)
+  * [Prerequisites](#prerequisites)
+  * [Steps](#steps)
+  * [Result](#result)
+  * [Example](#example-1)
+- [Reference](#reference)
+  * [Summary](#summary-2)
+
 ## Concept
 
 ### Summary
@@ -93,6 +107,6 @@ As a publisher, you can now receive comments and ratings for your videos. You ca
 
 ## Reference
 ### Summary
-If that information is not overwhelming enough, YouTube offers further video options for users interested in using YouTube for monetization and promotion purposes. You can visit their official help center in the link, below:
+If that information is not overwhelming enough, YouTube offers further video options for users interested in using YouTube for monetization and promotion purposes. 
 ### <Upload Videos in YouTube Studio>
-https://support.google.com/youtube/answer/57407?hl=en&co=GENIE.Platform%3DDesktop&oco=1#zippy=%2Cdetails%2Cmonetization%2Cad-suitability%2Cvideo-elements%2Cchecks%2Cvisibility%2Cunderstand-video-quality-processing
+You can visit their official help center [here](https://support.google.com/youtube/answer/57407?hl=en&co=GENIE.Platform%3DDesktop&oco=1#zippy=%2Cdetails%2Cmonetization%2Cad-suitability%2Cvideo-elements%2Cchecks%2Cvisibility%2Cunderstand-video-quality-processing).
